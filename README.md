@@ -8,6 +8,45 @@ The project simulates a real-world NFT collection launch, including smart contra
 
 ---
 
+## Project Structure
+```
+
+nft-launchpad-merkle/
+│
+├── Screenshots/
+│   ├── BatchMintUI.png
+│   ├── BatchMintSuccess.png
+│   ├── MintUI.png
+│   ├── MintSuccessState.png
+│   └── WalletConnection.png
+│
+├── contracts/
+│   └── MyNFT.sol
+│
+├── scripts/
+│   ├── deploy.js
+│   ├── generate-merkle.js
+│   └── setup.js
+│
+├── frontend/
+│   ├── pages/
+│   │   └── index.js
+│   └── package.json
+│
+├── .env.example
+├── .gitignore
+├── Dockerfile
+├── docker-compose.yml
+├── hardhat.config.js
+├── allowlist.json
+├── package.json
+├── package-lock.json
+└── README.md
+
+````
+
+---
+
 ## Tech Stack
 - Solidity
 - Hardhat
@@ -27,21 +66,6 @@ The project simulates a real-world NFT collection launch, including smart contra
 - Reveal mechanism for metadata
 - Dockerized local development environment
 - Frontend DApp for minting NFTs
-
----
-
-## Project Structure
-```
-
-contracts/       
-scripts/          
-frontend/         
-docker-compose.yml
-Dockerfile        
-allowlist.json    
-.env.example     
-
-````
 
 ---
 
@@ -101,14 +125,3 @@ No real secrets should be committed to the repository.
 - Dockerized Hardhat and frontend services running correctly
 
 ---
-
-## Conclusion
-
-This project demonstrates the complete lifecycle of launching an NFT collection, from smart contract development to frontend integration and containerized deployment.
-It highlights practical Web3 concepts such as Merkle Tree allowlists, gas-efficient minting, off-chain metadata handling, and Docker-based reproducibility.
-The implementation is suitable for learning, evaluation, and portfolio demonstration.
-
----
-
-
-
